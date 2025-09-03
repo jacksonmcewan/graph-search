@@ -1,17 +1,7 @@
-//
-//  heapnode.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
-
-
 
 // KEY is the weight
 // OBJECT is the index on the D vector (?)
 // LOCATION is the index on the heap
-
-
 
 #ifndef heapnode_h
 #define heapnode_h
@@ -23,15 +13,6 @@
 #include "locator.h"
 
 using namespace std;
-
-/*
- * heapnode.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
-
-// Location-aware entry (GTM 8.4.2)
-
-/*=========================================================================*/
 
 template<typename K, typename T>
 class HeapNode {

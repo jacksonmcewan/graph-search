@@ -1,9 +1,3 @@
-//
-//  errors.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
 
 #ifndef errors_h
 #define errors_h

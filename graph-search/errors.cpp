@@ -1,9 +1,3 @@
-//
-//  errors.cpp
-//  Project5
-//
-//  Created by Jackson McEwan on 12/1/21.
-//
 
 #include <stdio.h>
 #include "errors.h"

@@ -1,9 +1,3 @@
-//
-//  edge.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
 
 #ifndef edge_h
 #define edge_h

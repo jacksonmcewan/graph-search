@@ -1,9 +1,3 @@
-//
-//  locator.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
 
 #ifndef locator_h
 #define locator_h
@@ -12,11 +6,6 @@
 #include "heap.h"
 #include "graph.h"
 #include "errors.h"
-
-/*
- * locator.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
 
 template <typename K, typename T> class Heap;
 

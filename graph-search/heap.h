@@ -1,9 +1,3 @@
-//
-//  heap.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
 
 #ifndef heap_h
 #define heap_h
@@ -16,11 +10,6 @@
 #include "errors.h"
 
 using namespace std;
-
-/*
- * heap.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
 
 template <typename K, typename T> class Locator;
 template <typename K, typename T> class HeapNode;

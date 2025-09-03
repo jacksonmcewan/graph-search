@@ -1,9 +1,3 @@
-//
-//  graph.cpp
-//  Project5
-//
-//  Created by Jackson McEwan on 11/16/21.
-//
 
 #ifndef GRAPH_CPP
 #define GRAPH_CPP

@@ -1,9 +1,3 @@
-//
-//  vertex.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
 
 #ifndef vertex_h
 #define vertex_h
@@ -13,11 +7,6 @@
 #include <vector>
 
 using namespace std;
-
-/*
- * vertex.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
 
 enum class VertexLabel { visited, unvisited };
 

@@ -1,9 +1,3 @@
-//
-//  path.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
 
 #ifndef path_h
 #define path_h
@@ -13,11 +7,6 @@
 #include "vertex.h"
 
 using namespace std;
-
-/*
- * path.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
 
 class Path {
 

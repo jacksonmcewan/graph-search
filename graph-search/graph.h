@@ -1,12 +1,3 @@
-//
-//  graph.h
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
-
-
-
 
 // create adjacency matrix in this class
 // in read function, populate an adjacency matrix
@@ -25,12 +16,6 @@
 #include <vector>
 
 using namespace std;
-
-
-/*
- * graph.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
 
 class Graph
 {

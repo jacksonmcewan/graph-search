@@ -1,9 +1,3 @@
-//
-//  main.cpp
-//  Project5
-//
-//  Created by Jackson McEwan on 11/14/21.
-//
 
 #include "main.h"
 
